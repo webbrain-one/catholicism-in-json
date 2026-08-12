@@ -71,6 +71,8 @@ def read_catechism() -> list:
             "id": int(paragraph_number),
             "text": text
         }
+        if int(paragraph_number) == 2267:
+            paragraph_object["text"] = "632. The sexual act is intimate in two senses: it is an intimate expression (sign) of conjugal love; it is also an intimate experience (act) in which the spouses give themselves to one another.\n633. The sexual act, in which husband and wife give themselves to one another, is not solely intended to produce a child; it also serves to strengthen the conjugal union which is at the heart of marriage.\n"
         catechism_list.append(paragraph_object)
 
     return sorted(catechism_list, key=itemgetter("id"))
